@@ -3,15 +3,6 @@
 Videojuego de plataformas en **pygame** (proyecto final de Creación de Videojuegos).
 Cruza 5 niveles, esquiva o elimina enemigos, recoge llaves y municiones, y derrota al Demonio.
 
-## Cómo ejecutarlo
-
-```bash
-pip install -r requirements.txt
-python main.py
-```
-
-La primera vez genera sprites, sonidos y niveles de prueba en `assets/` (solo crea lo que falta,
-nunca sobrescribe tus archivos). Para regenerar todo desde cero: `python assets_gen.py --force`.
 
 ## Controles
 
@@ -51,6 +42,4 @@ nunca sobrescribe tus archivos). Para regenerar todo desde cero: `python assets_
 | Audio | Música distinta por nivel (`music_1..5.wav`) y efectos: disparo, golpe, daño, muerte, recoger, puerta, nivel completado, victoria y game over |
 | Flujo de objetos | Botiquín, munición, llave, power-up. Se acumulan, se gastan (munición, llave) y se pierden al morir (llaves) o al acabarse (power-up) |
 
-**Puntos extra incluidos:** cámara que sigue al jugador (niveles de 2048 px en ventana de 960),
-puertas con llave, y tutorial contextual en los primeros niveles (cuadros de pista).
 
