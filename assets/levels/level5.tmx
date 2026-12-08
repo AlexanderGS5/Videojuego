@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="64" height="17" tilewidth="32" tileheight="32" infinite="0" nextlayerid="3" nextobjectid="43">
+<properties>
+  <property name="title" value="Trono del Demonio"/>
+  <property name="music" value="music_5.wav"/>
+  <property name="requires_clear" type="bool" value="true"/>
+  <property name="sky_top" value="19,26,30"/>
+  <property name="sky_bottom" value="24,36,40"/>
+ </properties>
+
+ <tileset firstgid="1" name="tileset" tilewidth="32" tileheight="32" tilecount="162" columns="9">
+  <image source="tileset.png" width="288" height="576"/>
+ </tileset>
+ <layer id="1" name="ground" width="64" height="17">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,109,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,109,110,110,111,0,0,0,0,0,0,0,0,109,110,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,109,110,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,109,110,110,111,0,0,0,0,0,0,0,109,110,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,109,110,110,111,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+109,110,110,110,110,110,110,110,110,110,110,110,110,111,0,0,0,109,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,111,0,0,0,109,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,110,111,
+118,119,119,119,119,119,119,119,119,119,119,119,119,120,0,0,0,118,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,120,0,0,0,118,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,119,120
+</data>
+ </layer>
+ <objectgroup id="2" name="objects">
+  <object id="1" name="decoration" x="384" y="0" width="32" height="32">
+   <properties>
+    <property name="sprite" value="cave_rock_1"/>
+   </properties>
+  </object>
+  <object id="2" name="decoration" x="1152" y="32" width="32" height="32">
+   <properties>
+    <property name="sprite" value="cave_rock_2"/>
+   </properties>
+  </object>
+  <object id="3" name="decoration" x="704" y="32" width="32" height="32">
+   <properties>
+    <property name="sprite" value="cave_roof_1"/>
+   </properties>
+  </object>
+  <object id="4" name="decoration" x="1536" y="64" width="32" height="32">
+   <properties>
+    <property name="sprite" value="cave_roof_2"/>
+   </properties>
+  </object>
+  <object id="5" name="player_start" x="64" y="448" width="32" height="32">
+  </object>
+  <object id="6" name="goal" x="1952" y="416" width="32" height="64">
+  </object>
+  <object id="7" name="ammo" x="96" y="448" width="32" height="32">
+  </object>
+  <object id="8" name="ammo" x="288" y="352" width="32" height="32">
+  </object>
+  <object id="9" name="health" x="864" y="352" width="32" height="32">
+  </object>
+  <object id="10" name="ammo" x="1056" y="288" width="32" height="32">
+  </object>
+  <object id="11" name="health" x="1248" y="352" width="32" height="32">
+  </object>
+  <object id="12" name="power" x="1440" y="288" width="32" height="32">
+  </object>
+  <object id="13" name="ammo" x="1536" y="448" width="32" height="32">
+  </object>
+  <object id="14" name="ammo" x="1824" y="352" width="32" height="32">
+  </object>
+  <object id="15" name="health" x="1888" y="448" width="32" height="32">
+  </object>
+  <object id="16" name="skeleton" x="384" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="128"/>
+   </properties>
+  </object>
+  <object id="17" name="skeleton" x="960" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="128"/>
+   </properties>
+  </object>
+  <object id="18" name="orc" x="1152" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="160"/>
+   </properties>
+  </object>
+  <object id="19" name="skeleton" x="1408" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="128"/>
+   </properties>
+  </object>
+  <object id="20" name="demon" x="1664" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="200"/>
+   </properties>
+  </object>
+  <object id="21" name="skeleton" x="672" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="64"/>
+   </properties>
+  </object>
+  <object id="22" name="mushroom" x="224" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="64"/>
+   </properties>
+  </object>
+  <object id="23" name="skeleton" x="800" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="48"/>
+   </properties>
+  </object>
+  <object id="24" name="slime" x="1312" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="48"/>
+   </properties>
+  </object>
+  <object id="25" name="mushroom" x="1568" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="48"/>
+   </properties>
+  </object>
+  <object id="26" name="skeleton" x="1856" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="64"/>
+   </properties>
+  </object>
+  <object id="27" name="waypoint" x="448" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="28" name="waypoint" x="320" y="384" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="29" name="waypoint" x="576" y="416" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="30" name="bat" x="448" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+   </properties>
+  </object>
+  <object id="31" name="waypoint" x="960" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="32" name="waypoint" x="1344" y="224" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="33" name="waypoint" x="1600" y="352" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="34" name="waypoint" x="1280" y="384" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="35" name="bat" x="960" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+   </properties>
+  </object>
+  <object id="36" name="waypoint" x="704" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="h"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="37" name="waypoint" x="800" y="224" width="32" height="32">
+   <properties>
+    <property name="route" value="h"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="38" name="waypoint" x="864" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="h"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="39" name="waypoint" x="704" y="384" width="32" height="32">
+   <properties>
+    <property name="route" value="h"/>
+    <property name="idx" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="40" name="bat" x="704" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="h"/>
+   </properties>
+  </object>
+  <object id="41" name="hint" x="64" y="0" width="256" height="544">
+   <properties>
+    <property name="text" value="Último nivel: derrota al Demonio y a todos sus aliados"/>
+   </properties>
+  </object>
+  <object id="42" name="hint" x="1408" y="0" width="96" height="544">
+   <properties>
+    <property name="text" value="El rayo azul te da velocidad y doble daño por unos segundos"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

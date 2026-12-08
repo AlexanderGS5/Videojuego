@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="64" height="17" tilewidth="32" tileheight="32" infinite="0" nextlayerid="3" nextobjectid="28">
+<properties>
+  <property name="title" value="Camino del Bosque"/>
+  <property name="music" value="music_1.wav"/>
+  <property name="requires_clear" type="bool" value="false"/>
+  <property name="sky_top" value="90,160,230"/>
+  <property name="sky_bottom" value="200,225,250"/>
+ </properties>
+
+ <tileset firstgid="1" name="tileset" tilewidth="32" tileheight="32" tilecount="162" columns="9">
+  <image source="tileset.png" width="288" height="576"/>
+ </tileset>
+ <layer id="1" name="ground" width="64" height="17">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,0,0,0,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,0,0,0,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,
+10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,0,0,0,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,0,0,0,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12
+</data>
+ </layer>
+ <objectgroup id="2" name="objects">
+  <object id="1" name="decoration" x="864" y="416" width="32" height="32">
+   <properties>
+    <property name="sprite" value="tent"/>
+   </properties>
+  </object>
+  <object id="2" name="decoration" x="480" y="448" width="32" height="32">
+   <properties>
+    <property name="sprite" value="bush_green"/>
+   </properties>
+  </object>
+  <object id="3" name="decoration" x="992" y="448" width="32" height="32">
+   <properties>
+    <property name="sprite" value="bush_green"/>
+   </properties>
+  </object>
+  <object id="4" name="decoration" x="1824" y="448" width="32" height="32">
+   <properties>
+    <property name="sprite" value="bush_green"/>
+   </properties>
+  </object>
+  <object id="5" name="decoration" x="256" y="64" width="32" height="32">
+   <properties>
+    <property name="sprite" value="birds"/>
+   </properties>
+  </object>
+  <object id="6" name="decoration" x="1440" y="96" width="32" height="32">
+   <properties>
+    <property name="sprite" value="birds"/>
+   </properties>
+  </object>
+  <object id="7" name="player_start" x="64" y="448" width="32" height="32">
+  </object>
+  <object id="8" name="goal" x="1952" y="416" width="32" height="64">
+  </object>
+  <object id="9" name="ammo" x="192" y="448" width="32" height="32">
+  </object>
+  <object id="10" name="ammo" x="352" y="352" width="32" height="32">
+  </object>
+  <object id="11" name="health" x="576" y="288" width="32" height="32">
+  </object>
+  <object id="12" name="ammo" x="1184" y="352" width="32" height="32">
+  </object>
+  <object id="13" name="health" x="1344" y="288" width="32" height="32">
+  </object>
+  <object id="14" name="ammo" x="1504" y="352" width="32" height="32">
+  </object>
+  <object id="15" name="ammo" x="1664" y="448" width="32" height="32">
+  </object>
+  <object id="16" name="slime" x="704" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="128"/>
+   </properties>
+  </object>
+  <object id="17" name="slime" x="1280" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="128"/>
+   </properties>
+  </object>
+  <object id="18" name="slime" x="1600" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="96"/>
+   </properties>
+  </object>
+  <object id="19" name="slime" x="992" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="20" name="slime" x="288" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="21" name="slime" x="512" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="48"/>
+   </properties>
+  </object>
+  <object id="22" name="slime" x="1856" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="23" name="hint" x="32" y="0" width="224" height="544">
+   <properties>
+    <property name="text" value="Muévete con A / D o las flechas  ·  Salta con W, flecha arriba o Espacio"/>
+   </properties>
+  </object>
+  <object id="24" name="hint" x="288" y="0" width="192" height="544">
+   <properties>
+    <property name="text" value="J o X = disparar (gasta munición)  ·  K o Z = golpe cuerpo a cuerpo"/>
+   </properties>
+  </object>
+  <object id="25" name="hint" x="736" y="0" width="160" height="544">
+   <properties>
+    <property name="text" value="Cuidado con los huecos: caer cuesta una vida"/>
+   </properties>
+  </object>
+  <object id="26" name="hint" x="992" y="0" width="160" height="544">
+   <properties>
+    <property name="text" value="Los botiquines restauran tu vida y la munición recarga tu arma"/>
+   </properties>
+  </object>
+  <object id="27" name="hint" x="1760" y="0" width="192" height="544">
+   <properties>
+    <property name="text" value="Llega a la bandera para pasar al siguiente nivel"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

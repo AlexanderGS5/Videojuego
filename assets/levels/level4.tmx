@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="64" height="17" tilewidth="32" tileheight="32" infinite="0" nextlayerid="3" nextobjectid="41">
+<properties>
+  <property name="title" value="Umbral de la Caverna"/>
+  <property name="music" value="music_4.wav"/>
+  <property name="requires_clear" type="bool" value="true"/>
+  <property name="sky_top" value="32,49,56"/>
+  <property name="sky_bottom" value="42,60,65"/>
+ </properties>
+
+ <tileset firstgid="1" name="tileset" tilewidth="32" tileheight="32" tilecount="162" columns="9">
+  <image source="tileset.png" width="288" height="576"/>
+ </tileset>
+ <layer id="1" name="ground" width="64" height="17">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,2,3,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,0,0,0,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,0,0,0,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,
+10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,0,0,0,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,0,0,0,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12
+</data>
+ </layer>
+ <objectgroup id="2" name="objects">
+  <object id="1" name="decoration" x="256" y="192" width="32" height="32">
+   <properties>
+    <property name="sprite" value="approach_tree_1"/>
+   </properties>
+  </object>
+  <object id="2" name="decoration" x="992" y="192" width="32" height="32">
+   <properties>
+    <property name="sprite" value="approach_tree_2"/>
+   </properties>
+  </object>
+  <object id="3" name="decoration" x="1472" y="288" width="32" height="32">
+   <properties>
+    <property name="sprite" value="approach_rock"/>
+   </properties>
+  </object>
+  <object id="4" name="player_start" x="64" y="448" width="32" height="32">
+  </object>
+  <object id="5" name="goal" x="1952" y="416" width="32" height="64">
+  </object>
+  <object id="6" name="ammo" x="128" y="448" width="32" height="32">
+  </object>
+  <object id="7" name="health" x="352" y="352" width="32" height="32">
+  </object>
+  <object id="8" name="ammo" x="544" y="288" width="32" height="32">
+  </object>
+  <object id="9" name="health" x="1184" y="288" width="32" height="32">
+  </object>
+  <object id="10" name="ammo" x="1312" y="448" width="32" height="32">
+  </object>
+  <object id="11" name="ammo" x="1696" y="352" width="32" height="32">
+  </object>
+  <object id="12" name="ammo" x="1856" y="448" width="32" height="32">
+  </object>
+  <object id="13" name="health" x="1888" y="288" width="32" height="32">
+  </object>
+  <object id="14" name="orc" x="448" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="192"/>
+   </properties>
+  </object>
+  <object id="15" name="orc" x="1088" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="160"/>
+   </properties>
+  </object>
+  <object id="16" name="skeleton" x="1280" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="160"/>
+   </properties>
+  </object>
+  <object id="17" name="skeleton" x="1792" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="192"/>
+   </properties>
+  </object>
+  <object id="18" name="skeleton" x="896" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="19" name="orc" x="1536" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="20" name="mushroom" x="224" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="72"/>
+   </properties>
+  </object>
+  <object id="21" name="slime" x="608" y="448" width="32" height="32">
+   <properties>
+    <property name="dist" type="int" value="48"/>
+   </properties>
+  </object>
+  <object id="22" name="waypoint" x="640" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="d"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="23" name="waypoint" x="960" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="d"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="24" name="waypoint" x="768" y="384" width="32" height="32">
+   <properties>
+    <property name="route" value="d"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="25" name="bat" x="640" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="d"/>
+   </properties>
+  </object>
+  <object id="26" name="waypoint" x="1664" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="e"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="27" name="waypoint" x="1920" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="e"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="28" name="waypoint" x="1792" y="384" width="32" height="32">
+   <properties>
+    <property name="route" value="e"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="29" name="bat" x="1664" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="e"/>
+   </properties>
+  </object>
+  <object id="30" name="waypoint" x="992" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="31" name="waypoint" x="1152" y="192" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="32" name="waypoint" x="1312" y="288" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="33" name="waypoint" x="1152" y="384" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+    <property name="idx" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="34" name="bat" x="992" y="256" width="32" height="32">
+   <properties>
+    <property name="route" value="f"/>
+   </properties>
+  </object>
+  <object id="35" name="waypoint" x="1472" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="36" name="waypoint" x="1568" y="224" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="37" name="waypoint" x="1632" y="352" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="38" name="waypoint" x="1536" y="416" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+    <property name="idx" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="39" name="bat" x="1472" y="320" width="32" height="32">
+   <properties>
+    <property name="route" value="g"/>
+   </properties>
+  </object>
+  <object id="40" name="hint" x="64" y="0" width="256" height="544">
+   <properties>
+    <property name="text" value="Los orcos patrullan de A a B: resisten más disparos"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
